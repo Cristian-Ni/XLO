@@ -1,0 +1,243 @@
+html, body
+{
+    font-family: 'Open Sans', sans-serif;
+    font-size: 16px;
+    margin: 0;
+    min-height: 100%;
+}
+
+a
+{
+    text-decoration: none;
+}
+
+h1
+{
+    font-family: 'Fredoka One', cursive;
+}
+
+main
+{
+    flex:1;
+    width: 1200px;
+    max-width: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+}
+
+main.center
+{
+    align-content: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+header
+{
+    background-color: #00764f;
+    color: #fff;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer
+{
+    background-color: #0d1714;
+    color: #fff;
+    text-align: center;
+}
+
+header a, footer a
+{
+    color: #fff;
+    font-weight: bold;
+}
+
+header ul, footer ul, header li, footer li
+{
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+}
+
+header ul, footer ul
+{
+     display: flex;
+}
+
+footer ul
+{
+    justify-content: center;
+}
+
+header li, footer li 
+{
+    padding: 20px;
+}
+
+form
+{
+    margin: 0;
+    padding: 0;
+}
+
+form label::after
+{
+    content: ":";
+}
+
+fieldset
+{
+    border: 1px solid #666;
+    border-radius: 4px;
+    margin: 20px 0;
+}
+
+input, textarea, select
+{
+    font-family: 'Open Sans', sans-serif;
+    font-size: 16px;
+    width: 100%;
+    margin: 1px;
+    padding: 5px;
+    box-sizing: border-box;
+    border: 1px solid #00764f;
+    border-radius: 4px;
+}
+
+button, .button
+{
+    font-family: 'Open Sans', sans-serif;
+    font-size: 16px;
+    margin: 1px;
+    padding: 5px;
+    box-sizing: border-box;
+    border: none;
+    background-color: #00764f;
+    color: #fff;
+    border-radius: 4px;
+    padding: 6px 10px;
+}
+
+/* CLASSES ***************************************************************/
+
+.wrapper
+{
+    display: flex;
+    flex-direction: column;
+    min-height: 100%;
+}
+
+.logo
+{
+    font-family: 'Fredoka One', cursive;
+    font-size: 45px;
+    padding: 20px;
+}
+
+.copyright
+{
+    font-size: 85%;
+    margin: 5px;
+}
+
+.dialog
+{
+    width: 400px;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+.form
+{
+    width: 600px;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+.dialog h1
+{
+    text-align: center;
+    margin: 10px;
+}
+
+.table
+{
+    margin: 0;
+    padding: 0;
+    display: table;
+    width: 100%;
+}
+
+.table p
+{
+    margin: 10px;
+    display: table-row;
+}
+
+.table label
+{
+    display: table-cell;
+    padding: 10px 0;
+}
+
+p.center
+{
+    text-align: center;
+}
+
+.message
+{
+    margin: 0;
+    padding: 10px;
+    
+}
+
+.message.success
+{
+    background-color: #cbffe1;
+}
+
+.message.warning
+{
+    background-color: #fdffcb;
+}
+
+.message.error
+{
+    background-color: #ffcbcb;
+}
+
+.inputgroup
+{
+    display: flex;
+    padding: 20px;
+    background-color: #eee;
+}
+
+.inputgroup input, .inputgroup button, .inputgroup select
+{
+    border-radius: 0;
+    margin: 0;
+    border-right: none;
+}
+
+.inputgroup input:first-child
+{
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+}
+
+.inputgroup button:last-child
+{
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+}
+
+.mainsearch select
+{
+    flex-basis: 30%;
+}
